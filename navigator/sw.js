@@ -1,5 +1,5 @@
 const PREFIX = 'aas-navigator-';
-const CACHE = PREFIX + '5.3-pwa-1';
+const CACHE = PREFIX + '6.1-pwa-1';
 const ASSETS = ['./index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', event => event.waitUntil((async () => {
   const cache = await caches.open(CACHE);
